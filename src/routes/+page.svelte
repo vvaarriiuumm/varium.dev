@@ -1,6 +1,5 @@
 <script lang="ts">
-    const ascii = String.raw`
-                                                                                                                             ...'...                                                                                                            
+    const ascii = String.raw`                                                                                                                             ...'...                                                                                                            
                                                                                              ''''.                    ';>~<><<<<<<<<<<:.                                                                                                        
                                                                                         "l<+__++~~++~<__~ii>><<!lllI;I!iilII;;:;:I;;II;,'                             '^I<{/uXQmdkQ],                                                           
                                                                                     .,>+~~<>!!!lII:::,:;IIi><+~<>!!lll;:,^'^^^'^^"^^^''^,:;:".                '":!]tYZqbkhddqd*#oq0(,                                                           
@@ -115,20 +114,23 @@
 </script>
 
 <main>
-    <pre class="ascii mr-2">{ascii}</pre>
+    <pre class="ascii mr-2" title="I'll just keep moving forward">{ascii}</pre>
 
     <hero-content>
-        <h1 class="mb-2">Hey, I'm Josh</h1>
+        <h1 class="mb-2">hey, i'm josh</h1>
         <p>
-            I'm 20 years old and I'm a 3rd year CS student. Most of my work is focused on building things for social media editors.
-            I got into editing a few years ago through TikTok. I now operate the largest platform for scenepacks.
-            You can see everything I'm working on <a href="/projects">here</a>.
+            i'm 20 years old and i'm a 3rd year cs student.
             <br>
             <br>
-            You can find my edits on my TikTok account, although I don't post much anymore.
+            most of my work is focused on building things for social media editors.
+            i got into editing a few years ago through tiktok. i now operate the largest scenepacks platform in the world.
+            you can see everything i'm working on <a href="/projects">here</a>.
             <br>
             <br>
-            The best way to reach me is through email.
+            you can find my edits on my tiktok account, although i don't post much anymore. i also like movies, follow me on <a href="https://letterboxd.com/varium/">letterboxd</a>.
+            <br>
+            <br>
+            the best way to reach me is through email.
         </p>
 
 
