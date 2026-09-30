@@ -21,8 +21,6 @@ main {
 
 .ascii {
     font-size: 2.5px;
-    color: #ffffff;
-    filter: contrast(1.5) brightness(1.2);
 }
 
 .links a:hover {

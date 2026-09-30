@@ -120,18 +120,12 @@
     <hero-content>
         <h1 class="mb-2">Hey, I'm Josh</h1>
         <p>
-            I currently build software for social media editors.
+            I'm 20 years old and I'm a 3rd year CS student. Most of my work is focused on building things for social media editors.
+            I got into editing a few years ago through TikTok. I now operate the largest platform for scenepacks.
+            You can see everything I'm working on <a href="/projects">here</a>.
             <br>
             <br>
-            I'm working on <a href="https://scenepacks.com">scenepacks.com</a>,
-            a platform for editors to find scenes from movies and TV shows for their edits.
-            <br>
-            <br>
-            I'm also working on <a href="https://411editing.com">411editing.com</a>,
-            a social media platform and marketplace for editors.
-            <br>
-            <br>
-            I also make edits sometimes, you can find those on my TikTok account.
+            You can find my edits on my TikTok account, although I don't post much anymore.
             <br>
             <br>
             The best way to reach me is through email.
