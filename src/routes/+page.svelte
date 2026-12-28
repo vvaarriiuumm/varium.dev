@@ -152,9 +152,10 @@
 
     .landscape {
         width: 100%;
-        height: var(--banner-height);
-        object-fit: cover;
-        object-position: center calc(var(--banner-height) - 38.5vw);
+        /* The bottom 28% of the artwork is transparent. */
+        height: calc(var(--banner-height) / 0.72);
+        margin-bottom: calc(var(--banner-height) - var(--banner-height) / 0.72);
+        pointer-events: none;
     }
 
     main {
