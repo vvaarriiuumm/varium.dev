@@ -113,6 +113,8 @@
                                                                                                                              . .                                                                                                                `
 </script>
 
+<img class="landscape" src="/hillside.png" width="1920" height="1080" alt="" fetchpriority="high" />
+
 <main>
     <pre class="ascii mr-2" title="I'll just keep moving forward">{ascii}</pre>
 
@@ -142,3 +144,17 @@
         </div>
     </hero-content>
 </main>
+
+<style>
+    .landscape {
+        width: 100%;
+        height: 41vw;
+        object-fit: cover;
+        object-position: top;
+    }
+
+    main {
+        min-height: calc(100dvh - 41vw);
+        padding-block: 1rem 3rem;
+    }
+</style>
