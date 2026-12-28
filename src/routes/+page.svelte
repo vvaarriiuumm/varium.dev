@@ -113,7 +113,7 @@
                                                                                                                              . .                                                                                                                `
 </script>
 
-<img class="landscape" src="/hillside.png" width="800" height="116" alt="" fetchpriority="high" />
+<img class="landscape" src="/hillside.png" width="720" height="100" alt="" fetchpriority="high" />
 
 <main>
     <pre class="ascii mr-2" title="I'll just keep moving forward">{ascii}</pre>
@@ -148,14 +148,14 @@
 <style>
     .landscape,
     main {
-        --banner-height: max(14.5vw, 7rem);
+        --banner-height: max(calc(100vw * 100 / 720), 7rem);
     }
 
     .landscape {
         width: 100%;
         height: var(--banner-height);
         object-fit: cover;
-        object-position: 49% center;
+        object-position: 42% center;
         image-rendering: pixelated;
     }
 
