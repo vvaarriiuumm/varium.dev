@@ -146,15 +146,19 @@
 </main>
 
 <style>
+    .landscape, main {
+        --banner-height: clamp(18vw, 20svh, 27vw);
+    }
+
     .landscape {
         width: 100%;
-        height: 41vw;
+        height: var(--banner-height);
         object-fit: cover;
-        object-position: top;
+        object-position: center calc(var(--banner-height) - 38.5vw);
     }
 
     main {
-        min-height: calc(100dvh - 41vw);
+        min-height: calc(100dvh - var(--banner-height));
         padding-block: 1rem 3rem;
     }
 </style>
