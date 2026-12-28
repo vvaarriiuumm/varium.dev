@@ -113,7 +113,7 @@
                                                                                                                              . .                                                                                                                `
 </script>
 
-<img class="landscape" src="/hillside.png" width="3840" height="1080" alt="" fetchpriority="high" />
+<img class="landscape" src="/hillside.png" width="5760" height="1080" alt="" fetchpriority="high" />
 
 <main>
     <pre class="ascii mr-2" title="I'll just keep moving forward">{ascii}</pre>
@@ -148,9 +148,9 @@
 <style>
     .landscape,
     main {
-        --art-width: max(100vw, 44rem);
-        --art-height: calc(var(--art-width) * 9 / 32);
-        --banner-height: calc(var(--art-width) * 0.205);
+        --art-width: max(100vw, 48rem);
+        --art-height: calc(var(--art-width) * 3 / 16);
+        --banner-height: calc(var(--art-height) * 0.73);
     }
 
     .landscape {
