@@ -146,16 +146,17 @@
 </main>
 
 <style>
-    .landscape, main {
-        --banner-height: clamp(18vw, 20svh, 27vw);
+    .landscape,
+    main {
+        --banner-height: clamp(23vw, 24svh, 35vw);
     }
 
     .landscape {
         width: 100%;
-        /* The bottom 28% of the artwork is transparent. */
-        height: calc(var(--banner-height) / 0.72);
-        margin-bottom: calc(var(--banner-height) - var(--banner-height) / 0.72);
-        pointer-events: none;
+        height: var(--banner-height);
+        object-fit: cover;
+        /* Keep the last scattered pixels at the bottom of the banner. */
+        object-position: left calc(var(--banner-height) - 41vw);
     }
 
     main {
