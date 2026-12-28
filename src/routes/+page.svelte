@@ -148,15 +148,18 @@
 <style>
     .landscape,
     main {
-        --banner-height: clamp(23vw, 24svh, 35vw);
+        --art-width: max(100vw, 28rem);
+        --banner-height: calc(var(--art-width) * 0.41);
     }
 
     .landscape {
         width: 100%;
-        height: var(--banner-height);
+        height: calc(var(--art-width) * 9 / 16);
         object-fit: cover;
-        /* Keep the last scattered pixels at the bottom of the banner. */
-        object-position: left calc(var(--banner-height) - 41vw);
+        object-position: left top;
+        /* Let the intro use the transparent space below the last pixels. */
+        margin-bottom: calc(var(--banner-height) - var(--art-width) * 9 / 16);
+        pointer-events: none;
     }
 
     main {
